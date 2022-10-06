@@ -17,6 +17,12 @@
 <br/>
 <br/>
 
+<p align='center'>
+  <img src="https://github.com/isabelleysseric/Image-search-engine/blob/main/images/search_engine_cible.png" />
+</p>
+<br/>
+<br/>
+
 
 ## Etapes pour l'application
 
