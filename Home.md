@@ -2,7 +2,7 @@
 <br/>
 <br/>
 
-# **Indexation et recherche d'images par contenu**
+**Indexation et recherche d'images par contenu**
 <br/>
 <br/>
 
