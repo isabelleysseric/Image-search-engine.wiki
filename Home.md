@@ -1,4 +1,4 @@
-# [Moteur de recherche d'images](https://github.com/isabelleysseric/Image-search-engine/wiki)
+# Moteur de recherche d'images
 <br/>
 <br/>
 
