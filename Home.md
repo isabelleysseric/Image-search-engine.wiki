@@ -1,8 +1,4 @@
-# Moteur de recherche d'images
-<br/>
-<br/>
-
-# *Indexation et recherche d'images par contenu*
+# Moteur de recherche d'images<br/>*Indexation et recherche d'images par contenu*
 <br/>
 <br/>
 
