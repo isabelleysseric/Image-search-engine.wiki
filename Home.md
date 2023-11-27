@@ -1,6 +1,7 @@
 # Moteur de recherche d'images<br/>*Indexation et recherche d'images par contenu*
-<br/>
-<br/>
+<p align='center'>
+  <img src="https://github.com/isabelleysseric/Image-search-engine/blob/main/images/search_engine_cible.png" />
+</p>
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/Image-search-engine">Image-search-engine</a> (GitHub)
@@ -10,8 +11,6 @@
   &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelle-eysseric/">isabelle-eysseric</a> (LinkedIn) <br/><br/><br/>
 </p>
 <br/>
-<br/>
-
 
 ## Introduction
 
@@ -20,13 +19,6 @@
 <p align='justify'>Dans ce travail, je développe une technique basée sur les attributs couleur pour caractériser les images. Cette technique consiste à calculer l'histogramme afin d'avoir des informations relatives à la répartition fréquentielle des couleurs de l'image. L’histogramme est calculé pour chacune des images de la base de données. Une fois ces images caractérisées par leurs histogrammes, j'utilise la distance utiliser euclidienne pour mesurer le degré de similarité entre elles.</p><br/>
 <br/>
 <br/>
-
-<p align='center'>
-  <img src="https://github.com/isabelleysseric/Image-search-engine/blob/main/images/search_engine_cible.png" />
-</p>
-<br/>
-<br/>
-
 
 ## Etapes pour l'application
 
