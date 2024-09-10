@@ -1,4 +1,5 @@
-# Moteur de recherche d'images<br/>*Indexation et recherche d'images par contenu*
+<h1 align='center'>Image Search Engine<br>*Indexing and searching images by content*</h1>
+
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Image-search-engine/blob/main/images/search_engine_cible.png" />
 </p>
@@ -47,37 +48,39 @@
   <!-- Gazebo Sim -->
   <a href="https://hub.docker.com/u/isabelleysseric">
     <img src="https://img.shields.io/badge/Gazebo_Sim-orange?style=for-the-badge&logo={gazebosim}&logoColor=#2496ed" >
-  </a><br/>
+  </a><br>
   
 </h2>
-<br/>
+<br>
+
 
 ## Introduction
 
-<p align='justify'>Développement d'un moteur de recherche d'images qui permet d'extraire d'une base de données d'images, les images les plus similaires (similarité visuelle) à une image de référence.</p><br/>
+<p align='justify'>Development of an image search engine that allows to extract from an image database, the most similar images (visual similarity) to a reference image.</p><br>
 
-<p align='justify'>Dans ce travail, je développe une technique basée sur les attributs couleur pour caractériser les images. Cette technique consiste à calculer l'histogramme afin d'avoir des informations relatives à la répartition fréquentielle des couleurs de l'image. L’histogramme est calculé pour chacune des images de la base de données. Une fois ces images caractérisées par leurs histogrammes, j'utilise la distance utiliser euclidienne pour mesurer le degré de similarité entre elles.</p><br/>
-<br/>
-<br/>
+<p align='justify'>In this work, I develop a technique based on color attributes to characterize images. This technique consists of calculating the histogram in order to have information relating to the frequency distribution of the colors of the image. The histogram is calculated for each of the images in the database. Once these images are characterized by their histograms, I use the Euclidean distance to measure the degree of similarity between them.</p><br>
+<br>
+<br>
 
-## Etapes pour l'application
 
-1. Scénario de recherche d'images
-2. Représentation d'une image
-3. Histogramme pondéré de couleurs
+## Steps for the application
+
+1. Image search scenario
+2. Representation of an image
+3. Weighted color histogram
 4. Quantification
-5. Mesure de similarité entre les images
-<br/>
-<br/>
+5. Similarity measurement between images
+<br>
+<br>
 
 
-## Etapes pour l'utilisateur
-1. Sélection d'un répertoir cible à indexer
-2. Exécution de l'indexation
-3. Sélection d'une image requête
-4. Choix du répertoire cible de recherche
-5. Exécution de la recherche
-6. Affichage des images les plus similaires par ordre
-<br/>
-<br/>
+## Steps for the user
+1. Select a target directory to index
+2. Execute the indexing
+3. Select a query image
+4. Choose the target directory to search
+5. Execute the search
+6. Display the most similar images in order
+<br>
+<br>
 
