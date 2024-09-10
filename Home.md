@@ -1,4 +1,4 @@
-<h1 align='center'>Image Search Engine<br>*Indexing and searching images by content*</h1>
+<h1 align='center'>Image Search Engine<br><i>Indexing and searching images by content</i></h1>
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Image-search-engine/blob/main/images/search_engine_cible.png" />
